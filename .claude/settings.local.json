@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls \"C:/Users/david/.claude/skills/ui-ux-pro-max/scripts/\")",
+      "Read(//c/Users/david/.claude/skills/ui-ux-pro-max/**)",
+      "Bash(python3.exe --version)",
+      "Bash(py --version)",
+      "Bash(where python *)",
+      "Bash(python \"C:/Users/david/.claude/skills/ui-ux-pro-max/scripts/search.py\" \"android mobile navigation multiscreen app clean modern\" --design-system -p \"Multi-Screen Nav\" -f markdown)",
+      "PowerShell(Get-ChildItem \"C:\\\\Users\\\\david\\\\.claude\\\\skills\\\\ui-ux-pro-max\" -Force | ForEach-Object { $_.FullName })",
+      "PowerShell($item = Get-Item \"C:\\\\Users\\\\david\\\\.claude\\\\skills\\\\ui-ux-pro-max\\\\scripts\" -Force; Write-Output \"IsDir: $\\($item.PSIsContainer\\)\"; Write-Output \"Attributes: $\\($item.Attributes\\)\"; Write-Output \"LinkType: $\\($item.LinkType\\)\")",
+      "PowerShell(python \"C:\\\\Users\\\\david\\\\.claude\\\\skills\\\\ui-ux-pro-max\\\\scripts\" \"android mobile navigation multiscreen clean modern\" --design-system -p \"Multi-Screen Nav\" -f markdown 2>&1)",
+      "PowerShell(& \"C:\\\\Users\\\\david\\\\AppData\\\\Local\\\\Python\\\\bin\\\\python.exe\" \"C:\\\\Users\\\\david\\\\.claude\\\\skills\\\\ui-ux-pro-max\\\\scripts\" \"android mobile navigation multiscreen clean modern\" --design-system -p \"Multi-Screen Nav\" -f markdown 2>&1)",
+      "Read(//c/Users/david/.claude/**)"
+    ]
+  }
+}
